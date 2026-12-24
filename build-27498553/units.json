@@ -1,0 +1,380 @@
+{
+  "game": "Tactical Commanders R",
+  "build": "27498553",
+  "language": "zh-CN",
+  "author": "Expired",
+  "status": "community_proposal",
+  "units": [
+    {
+      "index": 1,
+      "category": "infantry",
+      "name_ko": "레일건너",
+      "name_zh_cn_current": "轨道炮手",
+      "name_zh_cn_proposed": "装甲掷弹兵"
+    },
+    {
+      "index": 2,
+      "category": "infantry",
+      "name_ko": "휴머노이드",
+      "name_zh_cn_current": "人形机甲",
+      "name_zh_cn_proposed": "火蝠"
+    },
+    {
+      "index": 3,
+      "category": "infantry",
+      "name_ko": "휴머노이드-II",
+      "name_zh_cn_current": "人形机甲-II",
+      "name_zh_cn_proposed": "狂热者"
+    },
+    {
+      "index": 4,
+      "category": "infantry",
+      "name_ko": "바즈노이드",
+      "name_zh_cn_current": "巴兹机甲",
+      "name_zh_cn_proposed": "大力神"
+    },
+    {
+      "index": 5,
+      "category": "infantry",
+      "name_ko": "트윈발칸",
+      "name_zh_cn_current": "双联火神炮",
+      "name_zh_cn_proposed": "机枪兵"
+    },
+    {
+      "index": 6,
+      "category": "infantry",
+      "name_ko": "트윈발칸-II",
+      "name_zh_cn_current": "双联火神炮-II",
+      "name_zh_cn_proposed": "漫步者"
+    },
+    {
+      "index": 7,
+      "category": "infantry",
+      "name_ko": "틸라노이드",
+      "name_zh_cn_current": "暴龙机甲",
+      "name_zh_cn_proposed": "毁灭者"
+    },
+    {
+      "index": 8,
+      "category": "infantry",
+      "name_ko": null,
+      "name_zh_cn_current": "外骨骼机甲",
+      "name_zh_cn_proposed": "潜伏者"
+    },
+    {
+      "index": 9,
+      "category": "infantry",
+      "name_ko": "자이안트",
+      "name_zh_cn_current": "巨人",
+      "name_zh_cn_proposed": "角斗士"
+    },
+    {
+      "index": 10,
+      "category": "infantry",
+      "name_ko": "자이안트-II",
+      "name_zh_cn_current": "巨人-II",
+      "name_zh_cn_proposed": "狂战士"
+    },
+    {
+      "index": 11,
+      "category": "infantry",
+      "name_ko": "블레이더",
+      "name_zh_cn_current": "剑刃者",
+      "name_zh_cn_proposed": "刀锋战士"
+    },
+    {
+      "index": 12,
+      "category": "infantry",
+      "name_ko": "팬텀",
+      "name_zh_cn_current": "幻影",
+      "name_zh_cn_proposed": "魅影"
+    },
+    {
+      "index": 13,
+      "category": "infantry",
+      "name_ko": "팬텀-II",
+      "name_zh_cn_current": "幻影-II",
+      "name_zh_cn_proposed": "鬼影"
+    },
+    {
+      "index": 14,
+      "category": "infantry",
+      "name_ko": "스나이퍼",
+      "name_zh_cn_current": "狙击手",
+      "name_zh_cn_proposed": "狙击手"
+    },
+    {
+      "index": 15,
+      "category": "infantry",
+      "name_ko": "GTA로켓런쳐",
+      "name_zh_cn_current": "GTA火箭发射器",
+      "name_zh_cn_proposed": "导弹兵"
+    },
+    {
+      "index": 16,
+      "category": "infantry",
+      "name_ko": "GTA로켓런쳐-II",
+      "name_zh_cn_current": "GTA火箭发射器-II",
+      "name_zh_cn_proposed": "毒刺"
+    },
+    {
+      "index": 17,
+      "category": "infantry",
+      "name_ko": "샤크",
+      "name_zh_cn_current": "鲨鱼",
+      "name_zh_cn_proposed": "守护神"
+    },
+    {
+      "index": 18,
+      "category": "infantry",
+      "name_ko": "골리앗",
+      "name_zh_cn_current": "歌利亚",
+      "name_zh_cn_proposed": "挑战者"
+    },
+    {
+      "index": 19,
+      "category": "tank",
+      "name_ko": "라이트바이크",
+      "name_zh_cn_current": "轻型摩托",
+      "name_zh_cn_proposed": "摩托车"
+    },
+    {
+      "index": 20,
+      "category": "tank",
+      "name_ko": "라이트바이크-II",
+      "name_zh_cn_current": "轻型摩托-II",
+      "name_zh_cn_proposed": "追踪者"
+    },
+    {
+      "index": 21,
+      "category": "tank",
+      "name_ko": "호버레이드",
+      "name_zh_cn_current": "悬浮突袭者",
+      "name_zh_cn_proposed": "地狱犬"
+    },
+    {
+      "index": 22,
+      "category": "tank",
+      "name_ko": "라이트캐논탱크",
+      "name_zh_cn_current": "轻型加农炮坦克",
+      "name_zh_cn_proposed": "轻战车"
+    },
+    {
+      "index": 23,
+      "category": "tank",
+      "name_ko": "라이트캐논탱크-II",
+      "name_zh_cn_current": "轻型加农炮坦克-II",
+      "name_zh_cn_proposed": "装甲车"
+    },
+    {
+      "index": 24,
+      "category": "tank",
+      "name_ko": "미디움탱크",
+      "name_zh_cn_current": "中型坦克",
+      "name_zh_cn_proposed": "移动要塞"
+    },
+    {
+      "index": 25,
+      "category": "tank",
+      "name_ko": "헤비탱크",
+      "name_zh_cn_current": "重型坦克",
+      "name_zh_cn_proposed": "惩戒者"
+    },
+    {
+      "index": 26,
+      "category": "tank",
+      "name_ko": "아틸러리",
+      "name_zh_cn_current": "火炮",
+      "name_zh_cn_proposed": "自走炮"
+    },
+    {
+      "index": 27,
+      "category": "tank",
+      "name_ko": "아틸러리-II",
+      "name_zh_cn_current": "火炮-II",
+      "name_zh_cn_proposed": "加农炮"
+    },
+    {
+      "index": 28,
+      "category": "tank",
+      "name_ko": "토르",
+      "name_zh_cn_current": "索尔",
+      "name_zh_cn_proposed": "雷霆"
+    },
+    {
+      "index": 29,
+      "category": "tank",
+      "name_ko": "듀크",
+      "name_zh_cn_current": "杜克",
+      "name_zh_cn_proposed": "公爵"
+    },
+    {
+      "index": 30,
+      "category": "tank",
+      "name_ko": "듀크-II",
+      "name_zh_cn_current": "杜克-II",
+      "name_zh_cn_proposed": "流星"
+    },
+    {
+      "index": 31,
+      "category": "tank",
+      "name_ko": "스푸키듀크",
+      "name_zh_cn_current": "幽灵杜克",
+      "name_zh_cn_proposed": "飞火"
+    },
+    {
+      "index": 32,
+      "category": "air",
+      "name_ko": "자낙",
+      "name_zh_cn_current": "扎纳克",
+      "name_zh_cn_proposed": "轰炸机"
+    },
+    {
+      "index": 33,
+      "category": "air",
+      "name_ko": "자낙-II",
+      "name_zh_cn_current": "扎纳克-II",
+      "name_zh_cn_proposed": "强袭机"
+    },
+    {
+      "index": 34,
+      "category": "air",
+      "name_ko": "엘롬브레",
+      "name_zh_cn_current": "埃尔翁布雷",
+      "name_zh_cn_proposed": "远程轰炸机"
+    },
+    {
+      "index": 35,
+      "category": "air",
+      "name_ko": "엑소리온",
+      "name_zh_cn_current": "埃克索里昂",
+      "name_zh_cn_proposed": "歼击机"
+    },
+    {
+      "index": 36,
+      "category": "air",
+      "name_ko": "엑소리온-II",
+      "name_zh_cn_current": "埃克索里昂-II",
+      "name_zh_cn_proposed": "疾风"
+    },
+    {
+      "index": 37,
+      "category": "air",
+      "name_ko": "화이어아글",
+      "name_zh_cn_current": "火焰雄鹰",
+      "name_zh_cn_proposed": "火凤凰"
+    },
+    {
+      "index": 38,
+      "category": "air",
+      "name_ko": "에어로파이터",
+      "name_zh_cn_current": "空战机",
+      "name_zh_cn_proposed": "空战机"
+    },
+    {
+      "index": 39,
+      "category": "air",
+      "name_ko": "오리온",
+      "name_zh_cn_current": "猎户",
+      "name_zh_cn_proposed": "战斗机"
+    },
+    {
+      "index": 40,
+      "category": "air",
+      "name_ko": "오리온-II",
+      "name_zh_cn_current": "猎户-II",
+      "name_zh_cn_proposed": "夜鹰"
+    },
+    {
+      "index": 41,
+      "category": "air",
+      "name_ko": "익스큐터",
+      "name_zh_cn_current": "处决者",
+      "name_zh_cn_proposed": "执法者"
+    },
+    {
+      "index": 42,
+      "category": "special",
+      "name_ko": "레이더스쿼드",
+      "name_zh_cn_current": "雷达小队",
+      "name_zh_cn_proposed": "雷达"
+    },
+    {
+      "index": 43,
+      "category": "special",
+      "name_ko": "메딕",
+      "name_zh_cn_current": "医疗兵",
+      "name_zh_cn_proposed": "医疗兵"
+    },
+    {
+      "index": 44,
+      "category": "special",
+      "name_ko": "메딕-II",
+      "name_zh_cn_current": "医疗兵-II",
+      "name_zh_cn_proposed": "战地医生"
+    },
+    {
+      "index": 45,
+      "category": "special",
+      "name_ko": "봄스쿼드",
+      "name_zh_cn_current": "爆破小队",
+      "name_zh_cn_proposed": "地雷兵"
+    },
+    {
+      "index": 46,
+      "category": "special",
+      "name_ko": "봄스쿼드-II",
+      "name_zh_cn_current": "爆破小队-II",
+      "name_zh_cn_proposed": "炸弹专家"
+    },
+    {
+      "index": 47,
+      "category": "special",
+      "name_ko": "리페리어",
+      "name_zh_cn_current": "维修者",
+      "name_zh_cn_proposed": "修理者"
+    },
+    {
+      "index": 48,
+      "category": "special",
+      "name_ko": "리페리어-II",
+      "name_zh_cn_current": "维修者-II",
+      "name_zh_cn_proposed": "工程师"
+    },
+    {
+      "index": 49,
+      "category": "special",
+      "name_ko": "힐제너레이터",
+      "name_zh_cn_current": "治疗发生器",
+      "name_zh_cn_proposed": "野战医院"
+    },
+    {
+      "index": 50,
+      "category": "special",
+      "name_ko": "레인저",
+      "name_zh_cn_current": "游骑兵",
+      "name_zh_cn_proposed": "生化兵"
+    },
+    {
+      "index": 51,
+      "category": "special",
+      "name_ko": "벙크노이드",
+      "name_zh_cn_current": "堡垒机甲",
+      "name_zh_cn_proposed": "碉堡车"
+    },
+    {
+      "index": 52,
+      "category": "special",
+      "name_ko": "드롭쉽",
+      "name_zh_cn_current": "运输机",
+      "name_zh_cn_proposed": "运输机"
+    },
+    {
+      "index": 53,
+      "category": "special",
+      "name_ko": "펠리우스",
+      "name_zh_cn_current": "佩利乌斯",
+      "name_zh_cn_proposed": "空雷机"
+    }
+  ]
+}
